@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness & Nutrition Coach 💪</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f4f4f4, #e0f7fa);
+    margin: 0;
+    padding: 20px;
+}
+
+.chatbox {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #00796b;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input[type="submit"] {
+    background-color: #00796b;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #004d40;
+}
+
+.response {
+    background: #e0f2f1;
+    padding: 15px;
+    border-left: 5px solid #00796b;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    .chatbox {
+        padding: 15px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="chatbox">
+        <h2>💪 FITNESS & NUTRITION COACH 💪</h2>
+        <form method="post">
+            <label>What would you like help with?</label>
+            <input type="text" name="user_input" placeholder="Type your question here..." required>
+            <input type="submit" value="Ask">
+        </form>
+        {% if response %}
+            <div class="response"><strong>Coach:</strong> {{ response }}</div>
+        {% endif %}
+    </div>
+</body>
+</html>
